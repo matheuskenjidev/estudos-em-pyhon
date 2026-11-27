@@ -1,10 +1,3 @@
-name = input("What is your name?")
-print(name)
-
-print(len(name))
-
-username = input("what is your name?")
-length = len(username)
-
-print(username)
-print(length)
+city = input("What city did you grow up in?\n")
+animal = input("whats your pet name?\n")
+print("your band name is " + city + " " + animal)
