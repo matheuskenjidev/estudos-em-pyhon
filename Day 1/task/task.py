@@ -1,3 +1,3 @@
-city = input("What city did you grow up in?\n")
-animal = input("whats your pet name?\n")
-print("your band name is " + city + " " + animal)
+# Write your code below this line 👇
+print("hello world\nteste")   
+print("salve" + " mano")
